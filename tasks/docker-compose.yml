@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  tasks-db-1:
+    image: postgres:latest
+    container_name: tasks-db-1
+    restart: always
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: postgres
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: changemeinprod!
